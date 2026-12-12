@@ -4,9 +4,6 @@ def over_10000(amount):
 def just_below_limit(amount):
     return amount['amount'] >= 9000 and amount['amount'] <= 10000
 
-
-
-
 def transact_time(time_of_transactions):
     for time_of_transaction in time_of_transactions:
         if (int(time_of_transaction['time']) >= 0 and int(time_of_transaction['time']) <= 600) and time_of_transaction['amount'] >= 5000:
